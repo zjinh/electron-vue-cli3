@@ -46,7 +46,7 @@
   },
   "overrides": {
     "minimatch@>=7.0.0 <11.0.1": "^11.0.9",
-    "tar": "^8.1.2"
+    "tar": "^8.2.3"
   },
   "appId": "com.zjinh.app.test"
 }
